@@ -1,4 +1,3 @@
-## Build with dotnet
 1. Download the source code of the mod (or use git):
       - https://github.com/batram/UCH-CustomBlocks/archive/refs/heads/main.zip
 
